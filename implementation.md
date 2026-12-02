@@ -92,3 +92,17 @@ The publish profile writes two framework-dependent single-file executables, each
   - libxml2 accepts a malformed `version="1."` with only a warning;
   - lxml raises only when the last logged message is an error.
 - **Expat decodes undeclared encodings one byte at a time.** The Python importer transcodes registered multi-byte encodings itself (`_transcode`).
+
+## After Each Task
+
+Build the solution in Release mode and run the tests the change could affect, then publish, each with the commands of "Build and test". The instructions this repository had until 2026-12-02 named a `publish-locally.bat` for the publish step, which it does not have.
+
+## Claude Cloud
+
+This repository is also worked on in Claude Cloud sessions. The rule for them is this repository's alone (the user, 2026-12-02). In such a session, contrary to `AGENTS.md`, section 16:
+
+- Commit, merge into `main`, and push at the end of each task or turn. This is a standing instruction to push, as section 16 allows one.
+- The committer is `Claude-<machine name>`, the machine's name without its digits, with the email `noreply@anthropic.com`, so that GitHub shows the commits as Verified. The author is that same name and address when the changes are the agent's, and the user when the changes are the user's (the user, 2026-12-02).
+- No `Co-Authored-By` line, as everywhere.
+
+In a local session, `AGENTS.md`, section 16, holds unchanged.
