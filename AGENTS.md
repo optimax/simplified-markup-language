@@ -59,6 +59,7 @@ Calculations do not depend on presentation: UI objects, a host, output formattin
 Design decisions and their status are in the design documents that `implementation.md` names.
 
 - Implement what the user approved. Never change or work around an approved decision without explicit approval.
+- When the user says where or how something is to be done, do it that way. If another way seems better, ask before building it; never build it and explain afterwards.
 - Do not blindly follow a decision that seems to make no sense. Ask the user to confirm it, say why, and offer alternatives (section 19, "Questions"). Once confirmed, follow it.
 - A proposal, a recommendation or an open question is not decided, in code, tests, comments or documents. Ask. Until answered, keep the choice easy to change and say which one you made.
 - Where the documents are silent on something users or other components will depend on (semantics, file and wire formats, protocols, public interfaces), ask; do not invent it. Record a choice made only to unblock work as a proposal, where `implementation.md` says.
